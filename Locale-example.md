@@ -1,6 +1,6 @@
 ## Here is an example for a locale file
 
----
+```YML
 en:
   # ------------------
   # Root translations
@@ -30,3 +30,4 @@ en:
 
   about:
     h1: "About"
+```
